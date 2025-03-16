@@ -13,8 +13,8 @@ It is also a lot more convenient to SSH your files via WIFI to your device rathe
 4. You can find the game version at the top of the window or under Version
 ![Fire Boy Game Version](https://github.com/user-attachments/assets/f2966942-d433-4772-8de0-358f7c97e756)
 
-Now, if your version is 4.2.2 >= head to the weston section, otherwise, frt is the way
+Now, if your version is 4.2.2 >= head to the Weston section, otherwise, FRT is the way
 
-weston
+Weston (Page is not ready)
 
-[frt](https://github.com/Doronimmo/GodotPorts/wiki/Godot-Versions-%E2%80%90-frt)
+[FRT](https://github.com/Doronimmo/GodotPorts/wiki/Godot-Versions-%E2%80%90-frt)
