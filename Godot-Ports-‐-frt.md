@@ -1,6 +1,7 @@
+### **How to port Godot games to Portmaster with frt**
 
-
-
+1. Download the test.zip from https://github.com/Doronimmo/GodotPorts/blob/main/frt/Test.zip
+2. Rename blah blah
 
 
 
