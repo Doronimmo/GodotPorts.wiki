@@ -12,3 +12,7 @@ It is also a lot more convenient to SSH your files via WIFI to your device rathe
 3. Locate the .pck or .exe file inside the game files and open it using the Godot RE Tools and determine the Godot version to see which runtime can help to translate the game information appropriately.
 4. You can find the game version at the top of the window or under Version
 ![Fire Boy Game Version](https://github.com/user-attachments/assets/f2966942-d433-4772-8de0-358f7c97e756)
+
+Now, if your version is 4.2.2 >= head to the weston section, otherwise, frt is the way
+weston: 
+frt: 
