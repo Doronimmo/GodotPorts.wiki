@@ -1,3 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 `if you cannot find a version of frt with the same version of godot, try the closest one, sometimes it works.`
 
 set var "runtime" in line ? of the Test.sh to your frt version (ie if godot ver = 3.5.3 => frt_3.5.3
