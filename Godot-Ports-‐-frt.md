@@ -1,6 +1,6 @@
 ### **How to port Godot games to Portmaster with FRT**
 
-1. Download the Test.zip from https://github.com/Doronimmo/GodotPorts/blob/main/frt/Test.zip<br/>
+1. Download the Test.zip from https://github.com/Doronimmo/GodotPorts/raw/refs/heads/main/frt/Test.zip<br/>
 2. Rename the Test.sh to the Actual Gamename.sh<br/>
 3. Rename those to match your Game directory and PCK name ( Make sure your GAMEDIR doesnt have any Spaces or Uppercase letters)<br/>
  *       GAMEDIR="/$directory/ports/InsertYourGameName"
