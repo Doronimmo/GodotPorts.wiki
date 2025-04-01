@@ -15,6 +15,6 @@ It is also a lot more convenient to SSH your files via WIFI to your device rathe
 
 Now, if your version is 4.2.2 >= head to the Weston section, otherwise, FRT is the way
 
-Weston (Page is not ready)
+[Weston](https://github.com/Doronimmo/GodotPorts/wiki/Godot-Ports-%E2%80%90-weston)
 
 [FRT](https://github.com/Doronimmo/GodotPorts/wiki/Godot-Versions-%E2%80%90-frt)
