@@ -19,4 +19,4 @@ godot executable names:
 5. Now test if the Game starts on your Device, if it does then edit and rename the .gptk<br/>
 You can find great information about how to do that here https://portmaster.games/gptokeyb-documentation.html<br/>
 
-**Note:** Most of the godot 4.x ports will have funnny kontrols and you will have to patch them out, see patching [wip - page no exist]
+**Note:** Most of the godot 4.x ports will have funnny kontrols and you will have to patch them out, see [patching](https://github.com/Doronimmo/GodotPorts/wiki/patching)
