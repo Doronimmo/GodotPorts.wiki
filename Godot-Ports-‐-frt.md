@@ -20,7 +20,7 @@ frt versions:
 * frt_3.3.4
 * frt_3.4.5
 * frt_3.5.2
-* frt_3.5.3
+* frt_3.5.3 (broken - use: frt_3.5.2)
 * frt_3.6
 * frt_4.0.4
 * frt_4.1.3
