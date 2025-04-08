@@ -19,4 +19,4 @@ godot executable names:
 5. Now test if the Game starts on your Device, if it does then edit and rename the .gptk<br/>
 You can find great information about how to do that here https://portmaster.games/gptokeyb-documentation.html<br/>
 
-**Note:** Most of the godot 4.x ports will have funnny controls and you will have to patch them out, see [patching](https://github.com/Doronimmo/GodotPorts/wiki/patching)
+**Note:** ~~Most of the godot 4.x ports will have funnny controls and you will have to patch them out, see [patching](https://github.com/Doronimmo/GodotPorts/wiki/patching)~~ this was fixed in the 0.2.7 westonpack update, but patching is the same for any change you'd want to make to the game.
