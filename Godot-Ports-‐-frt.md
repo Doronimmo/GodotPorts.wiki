@@ -7,7 +7,7 @@
  *       pck_filename="InsertYourGameName.pck"
  *       gptk_filename="InsertYourGameName.gptk"
 
-4. Set "runtime" in line 38 of the Test.sh to your FRT version (If the Godot version is = 3.5.3 => frt_3.5.3 )
+4. Set "runtime" in line 37 of the Test.sh to your FRT version (If the Godot version is = 3.5.3 => frt_3.5.3 )
 
 **Note:** If you cannot find a version of FRT with the same version of Godot, try the closest one, most times it works.<br/>
 Make sure you have the "version" you need installed on your device. To check that open PortMaster -> Settings -> Runtime Manager<br/>
