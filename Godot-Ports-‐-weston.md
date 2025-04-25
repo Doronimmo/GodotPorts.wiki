@@ -7,7 +7,7 @@
  *       pck_filename="InsertYourGameName.pck"
  *       gptk_filename="InsertYourGameName.gptk"
 
-4. Set "godot_runtime" in line 21 of the Test.sh to your godot version (If the Godot version is = 4.2.2 => godot_4.2.2) and set "godot_executable" in line 22 to the needed godot executable name (If the Godot version is = 4.2.2 => godot422.$DEVICE_ARCH)
+4. Set "godot_runtime" in line 20 of the Test.sh to your godot version (If the Godot version is = 4.2.2 => godot_4.2.2) and set "godot_executable" in line 21 to the needed godot executable name (If the Godot version is = 4.2.2 => godot422.$DEVICE_ARCH)
 
 **Note:** Make sure you have the "version" you need installed on your device. To check that open PortMaster -> Settings -> Runtime Manager<br/>
 
