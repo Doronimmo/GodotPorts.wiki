@@ -15,6 +15,7 @@ godot executable names:
 * godot422.$DEVICE_ARCH
 * godot43.$DEVICE_ARCH
 * godot44.$DEVICE_ARCH
+* godot441.$DEVICE_ARCH
 
 5. Now test if the Game starts on your Device, if it does then edit and rename the .gptk<br/>
 You can find great information about how to do that here https://portmaster.games/gptokeyb-documentation.html<br/>
